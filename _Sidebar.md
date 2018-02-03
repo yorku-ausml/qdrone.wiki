@@ -1,10 +1,5 @@
 # [[Home]]
 
-# Practice
-[[Item List]]
-
-[[Flight Preparation]]
-
 # Principle
 [[UWB-based Ranging]]
 
@@ -13,6 +8,11 @@
 [[Localization (Filtering-based)]]
 
 [[Localization (Graph-based)]]
+
+# Practice
+[[Item List]]
+
+[[Flight Preparation]]
 
 # Miscellaneous
 [[Useful Links]]
