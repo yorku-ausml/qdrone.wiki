@@ -12,6 +12,5 @@ Prepare the following things:
 
 * Make sure that the 'Stick Mode' is set to 'Mode 2' in the 'Remote Controller Settings' of 'DJI Go'.
 * When 'DJI Go' keeps 'disconnected', try to re-connect RC with MD by re-plugging in the USB-USB cable.
-
   Please keep 'DJI Go' app running, while re-plugging in the USB-USB cable.
 
