@@ -3,7 +3,7 @@ Prepare the following things:
 * DJI M100
 * Remote controller (RC)
 * Laptop
-* USB-USB cable
+* USB-USB cable (for connecting the laptop with DJI M100)
 
 ### Steps
 1. Run 'DJI Assistant' program in the laptop. We tested 'DJI Assistant 2 v1.1.6 (for Windows)' which was released on 2017-09-07.
