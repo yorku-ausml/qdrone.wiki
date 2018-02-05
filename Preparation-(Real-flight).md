@@ -1,7 +1,17 @@
-0. Prepare DJI M100, a remote controller (RC), a mobile device (MD), and a USB-USB cable (for connecting the remote controller with the mobile device).
+Prepare the following things:
 
-1. Connect the RC with the MD using the USB-USB cable.
+* DJI M100
+* Remote controller (RC)
+* Mobile device (MD)
+* USB-USB cable (for connecting the remote controller with the mobile device).
 
-2. Run 'DJI GO' app(Not 'DJI GO 4') in the MD ,
-4. Turn on DJI M100 and RC.
+### Steps
+1. Connect RC with MD using USB-USB cable.
+2. Run 'DJI Go' app (not 'DJI Go 4' !!) in the MD, select 'DJI M100' as a device.
+3. Turn on DJI M100 and RC.
+
+* Make sure that the 'Stick Mode' is set to 'Mode 2' in the 'Remote Controller Settings' of 'DJI Go'.
+* When 'DJI Go' keeps 'disconnected', try to re-connect RC with MD by re-plugging in the USB-USB cable.
+
+  Please keep 'DJI Go' app running, while re-plugging in the USB-USB cable.
 
