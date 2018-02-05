@@ -14,7 +14,7 @@
 
 [[Preparation (Real flight)]]
 
-[[Preparation (Simulation)]]
+[[Preparation (Simulated flight)]]
 
 # Miscellaneous
 [[Useful Links]]
