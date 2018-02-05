@@ -12,7 +12,9 @@
 # Practice
 [[Item List]]
 
-[[Flight Preparation]]
+[[Preparation (Real flight)]]
+
+[[Preparation (Simulation)]]
 
 # Miscellaneous
 [[Useful Links]]
