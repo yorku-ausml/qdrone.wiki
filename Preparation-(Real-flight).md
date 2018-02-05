@@ -2,7 +2,7 @@ Prepare the following things:
 
 * DJI M100
 * Remote controller (RC)
-* Mobile device (MD)
+* Mobile device (MD) such as a cell phone
 * USB-USB cable (for connecting the remote controller with the mobile device).
 
 ### Steps
