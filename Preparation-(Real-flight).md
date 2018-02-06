@@ -6,7 +6,7 @@ Prepare the following things:
 * USB-microUSB cable (for connecting RC with MD)
 
 ### Steps
-1. Connect RC with MD using USB-USB cable.
+1. Connect RC with MD using USB-microUSB cable.
 2. Run 'DJI Go' app (not 'DJI Go 4' !!) in the MD, select 'DJI M100' as a device.
 3. Turn on DJI M100 and RC. Make sure that the LEDs of DJI M100 and RC are blinking to indicate normal status.
 
