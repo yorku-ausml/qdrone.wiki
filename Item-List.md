@@ -11,7 +11,7 @@ We have the following items:
 | Drone etc        | DJI battery charger (for remote controller)     |    1 |                       |
 | Computer         | Intel NUC (717BNH I7-7567U)                     |    2 |                       |
 | Computer battery | 19V battery                                     |    1 | Silver colored        |
-| Computer cable   | Power cable (for 19V battery ↔ Intel NUC        |    1 |                       |
+| Computer cable   | Power cable (for 19V battery ↔ Intel NUC)       |    1 |                       |
 | Computer cable   | Serial TTL cable (for drone ↔ computer)         |    1 |                       |
 | Computer etc     | Keyboard                                        |    2 |                       |
 | Computer etc     | Mouse                                           |    2 |                       |
