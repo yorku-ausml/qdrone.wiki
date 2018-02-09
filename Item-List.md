@@ -26,6 +26,7 @@ We have the following items:
 | GCS              | Wifi router                                     |    1 |                       |
 | GCS              | Table                                           |    1 |                       |
 | GCS              | Chair                                           |    3 |                       |
+| Battery          | 110V battery                                    |    1 | Duracell              |
 
 
 
