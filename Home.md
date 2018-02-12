@@ -1,3 +1,4 @@
 Welcome to the vai_uav wiki!!
 
-![](https://github.com/yorku-ausml/vai_uav/blob/master/doc_supp/test1.jpg)
+[![Click to watch a video](https://github.com/yorku-ausml/vai_uav/blob/master/doc_supp/test1.jpg)](https://youtu.be/Gx7FdwLc2UU)
+
