@@ -10,7 +10,7 @@ Make sure that the following batteries are fully charged.
 
 ## UWB station setup
 ### Installing UWB stations
-Install UWB stations (Now, we use Unit 100, 101, 102, 103 as UWB stations.)
+* Install UWB stations (Now, we use Unit 100, 101, 102, 103 as UWB stations.)
 * Make all the UWB stations have different height.
 * Install stations with the following configuration:
 
