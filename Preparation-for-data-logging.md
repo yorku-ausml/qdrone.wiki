@@ -30,7 +30,7 @@ Make sure that the following batteries are fully charged.
 ### Installing GCS
 * Turn on Wifi router, 24-inches monitor, and GCS laptop.
 
-### Connecting GCS with drone
+### Connecting GCS with Intel NUC (drone payload)
 * Turn on **Intel NUC with 24-inches monitor, a keyboard and a mouse**.
 * Connect Intel NUC to the Wifi router (through wireless connection).
 * Access Intel NUC through VNC viewer of the GCS laptop.
