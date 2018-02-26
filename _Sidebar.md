@@ -16,5 +16,7 @@
 
 [[Preparation (Simulated flight)]]
 
+[[Preparation for data logging]]
+
 # Miscellaneous
 [[Useful Links]]
