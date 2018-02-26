@@ -37,7 +37,7 @@ Make sure that the following batteries are fully charged.
 <br/>
 
 
-## Turning on drone and starting the data logging.
+## Turning on drone and starting the data logging
 * Turn on DJI M100.
 * Turn on DJI remote controller.
 * Run the ROS packages described in https://github.com/jungwonkang/vai_uav_data_logger
