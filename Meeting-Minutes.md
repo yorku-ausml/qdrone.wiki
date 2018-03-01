@@ -14,10 +14,5 @@ Progress
 * Converting EKF-based localization matlab code into the C++ one
 
 Comments
-* SFOC
-
-
-
-
-
+* SFOC: Morgan (UoC)
 
