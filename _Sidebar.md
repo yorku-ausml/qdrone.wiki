@@ -19,4 +19,6 @@
 [[Preparation for data logging]]
 
 # Miscellaneous
+[[Meeting Minutes]]
+
 [[Useful Links]]
