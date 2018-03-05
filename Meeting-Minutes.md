@@ -1,10 +1,11 @@
 ## Jan 23, 2018
-Pro
+Progress
 * Literature survey
 * Writing a matlab code for EKF-based localization and range-only SLAM.
 
 Comments
-* MAAC
+* Indoor test area might be introduced by MAAC.
+* In RO-SLAM, Particle filter could be better than EKF.
 <br/>
 
 
@@ -14,5 +15,8 @@ Progress
 * Converting EKF-based localization matlab code into the C++ one
 
 Comments
-* SFOC: Morgan (UoC)
+* Getting SFOC could be guided by Morgan (UoC).
+<br/>
+
+
 
