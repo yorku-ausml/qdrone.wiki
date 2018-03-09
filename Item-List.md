@@ -44,7 +44,7 @@ We have the following items:
 
 ## Packing for 20180309 experiment
 * DJI M100 drone body
-* Medium size box1 (transparent) : Drone batteries, RC remote controller
+* Medium size box1 (transparent) : Drone batteries, Propellers, RC remote controller
 * Medium size box2 (transparent) : UWB modules, USB-to-microUSB cable, Laser distance measurer
 * Large size box1 (black) : 110v battery (Duracell), 24-inches monitor, Wifi router, keyboard, 2 mouse
 * Large size box2 (black) : Tripods, chairs
