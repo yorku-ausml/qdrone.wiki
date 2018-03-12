@@ -14,11 +14,10 @@ Note that this dataset is **private** so far. The dataset files can be opened wi
 <br/>
 
 ## Dataset files
+You can download bag files or csv files (generated from the bag files).
 
-[bag files](https://drive.google.com/file/d/1Z_1DWTLFYVyVula999F0B6qPvRs9gXQ7/view?usp=sharing)
-
-[csv files](https://drive.google.com/file/d/1GzMJIu1mNSM9vIAOM4USonVdSnpoxu_7/view?usp=sharing)
-<br/>
+* [bag files](https://drive.google.com/file/d/1Z_1DWTLFYVyVula999F0B6qPvRs9gXQ7/view?usp=sharing)
+* [csv files](https://drive.google.com/file/d/1GzMJIu1mNSM9vIAOM4USonVdSnpoxu_7/view?usp=sharing)
 <br/>
 
 
