@@ -19,6 +19,7 @@ You can download bag files or csv files (generated from the bag files).
 * [bag files](https://drive.google.com/file/d/1Z_1DWTLFYVyVula999F0B6qPvRs9gXQ7/view?usp=sharing)
 * [csv files](https://drive.google.com/file/d/1GzMJIu1mNSM9vIAOM4USonVdSnpoxu_7/view?usp=sharing) 
   (Now, it contains only UWB data.)
+  - Two rows are one set of data. The upper row indicates sensor type, and the lower row contains sensor data.
 <br/>
 
 
