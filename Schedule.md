@@ -7,7 +7,7 @@
 
 * Some conferences whose submission deadline is May ~ July
 
-* [ICRA 2019 (May 20-24, Montreal)]
+* ICRA 2019 (May 20-24, Montreal)
   - Sept 10 2018 - Abstract submission deadline
   - Sept 10 2018 - Full Paper Submission deadline
   - Jan 7 2019 - Notification of acceptance date
