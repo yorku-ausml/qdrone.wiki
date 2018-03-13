@@ -1,10 +1,5 @@
-* asfasd
-* adsasd
-* a
 * [CSRS 2018 (Canadian Symposium on Remote Sensing, June 19-21 2018, Saskatoon, SK)](https://crss-sct.ca/conferences/csrs-2018/) 
   - [Abstract](https://github.com/yorku-ausml/vai_uav/blob/master/doc/conference_csrs2018/csrs2018_abstract_jungwonkang_ver1.pdf)
 
-
-
-
-
+* Release of EKF-based UAV Positioning :
+* Release of Smoothing-based UAV Positioning :
