@@ -5,6 +5,8 @@
 
 * Release of Software Package for Smoothing-based UAV Positioning : Apr 15 2018
 
+* Some conferences whose submission deadline is May ~ July
+
 * [ICRA 2019 (May 20-24, Montreal)]
   - Sept 10 2018 - Abstract submission deadline
   - Sept 10 2018 - Full Paper Submission deadline
