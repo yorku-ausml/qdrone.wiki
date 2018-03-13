@@ -3,7 +3,7 @@ This dataset contains sensor data from Time Domain UWB P440 and DJI N1 flight co
 
 In order to get the data, we used our custom ROS package in https://github.com/jungwonkang/vai_uav_data_logger
 
-We gathered the data at the Toronto Track and Field Centre on Mar 9 (Fri) 2018, and the data was acquired according to [our experimental plan](https://github.com/yorku-ausml/vai_uav/blob/master/doc/plan_for_experiment20180309.pdf).
+We gathered the data at the Toronto Track and Field Centre on Mar 9 (Fri) 2018, and the data was acquired according to [our experimental plan](https://github.com/yorku-ausml/vai_uav/blob/master/doc/plan_for_experiment20180309/plan_for_experiment20180309.pdf).
 
 For more details of ROS messages provided by DJI N1 flight controller, please visit
   - http://wiki.ros.org/dji_sdk
