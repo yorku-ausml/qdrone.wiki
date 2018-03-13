@@ -12,6 +12,9 @@
 # Dataset
 [[Dataset from Exp20180309]]
 
+# Schedule
+[[Schedule]]
+
 # Miscellaneous
 [[Meeting Minutes]]
 
