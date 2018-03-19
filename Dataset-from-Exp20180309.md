@@ -23,6 +23,17 @@ You can download bag files or csv files (generated from the bag files).
 <br/>
 
 
+The positions of the UWB stations are as follows: (Unit: m)
+
+| Module  |  X      |  Y      |  Z      | 
+|:-------:|:-------:|:-------:|:-------:|
+| 100     | 0       | 0       | 1.526   |
+| 101     | 9.665   | 0       | 1.091   |
+| 102     | -0.051  | 10.578  | 1.730   |
+| 103     | 9.538   | 10.049  | 1.443   |
+<br/>
+
+
 ## Description of dataset files
 
 | Name                    | Duration       | Description                                 |
