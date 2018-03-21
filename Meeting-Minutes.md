@@ -18,5 +18,14 @@ Comments
 * Getting SFOC could be guided by Morgan (UoC).
 <br/>
 
+## Mar 20, 2018
+Progress
+* Data logging (UWB range, IMU)
+* localization with EKF and trilateration algorithm.
 
+Comments
+* Ground truth retrieval with Leica TCA 1800.
+* A paper of interest: "Build your own visual-inertial odometry aided cost-effective and open-source autonomous drone".
+* items to buy : 360 degrees prism, ZR300 camera
+<br/>
 
