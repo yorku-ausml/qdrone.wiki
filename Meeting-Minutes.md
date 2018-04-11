@@ -33,6 +33,7 @@ Comments
 ##  Apr 11, 2018
 Progress
 * Mathematical derivation of EKF in NTU paper - error propagation, linearization in EKF
+* 7 parameter to fix the coordinate system, information filter
 
 Comments
 * buy prism and book the site for experiment
