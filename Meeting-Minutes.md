@@ -32,7 +32,9 @@ Comments
 
 ##  Apr 11, 2018
 Progress
-* Mathematical derivation of EKF in NTU paper 
+* Mathematical derivation of EKF in NTU paper - error propagation, linearization in EKF
 
 Comments
+* buy prism and book the site for experiment
+* experiment with ground truth
 <br/>
