@@ -29,3 +29,10 @@ Comments
 * items to buy : 360 degrees prism, ZR300 camera
 <br/>
 
+
+##  Apr 11, 2018
+Progress
+* Mathematical derivation of EKF in NTU paper 
+
+Comments
+<br/>
