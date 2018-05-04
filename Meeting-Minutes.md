@@ -39,3 +39,15 @@ Comments
 * buy prism and book the site for experiment
 * experiment with ground truth
 <br/>
+
+
+##  May 4, 2018
+Progress
+* A
+* A
+
+Comments
+* A
+* A
+<br/>
+
