@@ -29,7 +29,7 @@ Make sure that the following batteries are fully charged.
 ## GCS setup
 ### Arranging GCS
 * Place a table and chairs
-* Put Wifi router, 24-inches monitor, and GCS laptop on the table.
+* Put Wifi router, 24-inches monitor, and GCS laptop on the table, and 110v battery under the table.
 * Turn on Wifi router, 24-inches monitor, and GCS laptop.
 
 ### Connecting GCS with Intel NUC (drone payload)
