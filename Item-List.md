@@ -49,3 +49,13 @@ We have the following items:
 * Large size box1 (black) : 110v battery (Duracell), 24-inches monitor & HDMI cable & Power cable, Wifi router, keyboard, 2 mouse
 * Large size box2 (black) : Tripods, chairs
 * Table
+
+## Packing for 20180516 experiment
+* DJI M100 box : Drone body, DJI batteries, Propellers, NUC power cable
+* Box M1 : RC remote controller, DJI battery charger, 220-110v socket
+* Box M2 : UWB modules, USB-to-microUSB cable, Laser distance measurer
+* Box L1 : 110v battery (Duracell), 24-inches monitor & HDMI cable & Power cable, Wifi router, keyboard, mouse
+* Box L2 : Tripods, chairs
+* Table
+* Laptops
+* A document for program setting
