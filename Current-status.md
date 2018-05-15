@@ -1,4 +1,5 @@
 Written May 15 2018
+  - Integration with MIR drone
   - Getting ground-truth trajectory of a drone
   - Preparing CSRS 2018 conference
     - Developing EKF-based localization  
