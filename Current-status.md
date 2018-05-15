@@ -4,7 +4,7 @@ Written May 15 2018
     - Developing EKF-based localization  
     - Developing SAM-based localization
   - Preparing SFOC and insurance
-  - Picking up DJI M600 from OmniView Tech, and putting TB48D battery for fixing it.
+  - Picking up DJI M600 from OmniView Tech, and putting TB48D battery for fixing it
 
 
 
