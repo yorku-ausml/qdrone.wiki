@@ -1,4 +1,12 @@
-## Prerequisites
+We need to setup the following things:
+* UWB stations
+* GCS
+* Drone
+* Total station (if we have)
+<br/>
+
+
+## 0. Prerequisites
 Make sure that the following batteries are fully charged.
 * Drone batteries (TD47, TD48)
 * 5 UWB module batteries
@@ -8,7 +16,7 @@ Make sure that the following batteries are fully charged.
 <br/>
 
 
-## UWB station setup
+## 1. UWB station setup
 ### Installing UWB stations
 * Install UWB stations (Now, we use Unit 100, 101, 102, 103 as UWB stations.)
 * Make all the UWB stations have different height.
@@ -26,7 +34,7 @@ Make sure that the following batteries are fully charged.
 <br/>
 
 
-## GCS setup
+## 2. GCS setup
 ### Arranging GCS
 * Place a table and chairs
 * Put Wifi router, 24-inches monitor, and GCS laptop on the table, and 110v battery under the table.
@@ -39,7 +47,7 @@ Make sure that the following batteries are fully charged.
 <br/>
 
 
-## Turning on drone and starting the data logging
+## 3. Turning on drone and starting the data logging
 * Turn on DJI M100.
 * Turn on DJI remote controller.
 * Run the ROS packages described in https://github.com/jungwonkang/vai_uav_data_logger
