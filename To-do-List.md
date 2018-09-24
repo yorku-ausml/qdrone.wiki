@@ -15,11 +15,11 @@
       - Summary: introduction to UWB-aided localization using EKF and Smoothing
       - Deadline1(for abstract): Sept 28th, 2018
       - Deadline2: Nov 16th, 2018
-      - Conference: Mar 19-22, 2019, Newark, USA
+      - Conference: Mar 19-22th, 2019, Newark, USA
     - [MDPI Drones - Special Issue "UAS Navigation and Orientation"](http://www.mdpi.com/journal/drones/special_issues/uav_navori)
       - First author: Kunwoo
       - Summary: details about UWB-aided localization using EKF
-      - Deadline: Oct 31, 2018
+      - Deadline: Oct 31th, 2018
   - Implementation
     - Converting current MATLAB code into c++ code for real-time operation
     - Path planning and following
