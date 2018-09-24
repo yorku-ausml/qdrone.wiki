@@ -23,9 +23,8 @@
   - Implementation
     - Converting current MATLAB code into c++ code for real-time operation
     - Path planning and following
-  - Item purchase
-    - a6
-    - a7
+  - [Item purchase](https://github.com/yorku-ausml/qdrone/blob/master/doc/items_list_ORF_CFI_20180916/list_items_to_be_purchased_ORF_CFI_20180916.zip)
+    - aaaa    
 <br/>
 
 
