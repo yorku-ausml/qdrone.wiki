@@ -1,5 +1,5 @@
 # [[Home]]
-[[Current state]]
+[[To do List]]
 
 # Practice
 [[Item List]]
