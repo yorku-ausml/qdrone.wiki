@@ -1,6 +1,5 @@
 # [[Home]]
-
-[[Current status]]
+[[Current state]]
 
 # Practice
 [[Item List]]
