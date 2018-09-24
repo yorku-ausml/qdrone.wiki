@@ -21,9 +21,8 @@
       - Summary: details about UWB-aided localization using EKF
       - Deadline: Oct 31, 2018
   - Implementation
-    - a3
-    - a4
-    - a5
+    - Converting current MATLAB code into c++ code for real-time operation
+    - Path planning and following
   - Item purchase
     - a6
     - a7
