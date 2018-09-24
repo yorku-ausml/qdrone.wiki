@@ -40,14 +40,3 @@ Comments
 * experiment with ground truth
 <br/>
 
-
-##  May 4, 2018
-Progress
-* A
-* A
-
-Comments
-* A
-* A
-<br/>
-
