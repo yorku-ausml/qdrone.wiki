@@ -1,4 +1,4 @@
-Written May 15 2018
+**Written on May 15 2018**
   - Integration with MIR drone
   - Getting ground-truth trajectory of a drone
   - Preparing CSRS 2018 conference
@@ -6,6 +6,29 @@ Written May 15 2018
     - Developing SAM-based localization
   - Preparing SFOC and insurance
   - Picking up DJI M600 from OmniView Tech, and putting TB48D battery for fixing it
+<br/>
+
+**Written on Sept 24 2018**
+  - Paper writing
+    - [IEEE Drones for Infrastructure - A Technical Workshop (IEEE DFI'19)](http://www.dronesforinfrastructure.org/call_for_papers/)
+      - First author: Jungwon
+      - Summary: introduction to UWB-aided localization using EKF and Smoothing
+      - Deadline1(for abstract): Sept 28th, 2018
+      - Deadline2: Nov 16th, 2018
+      - Conference: Mar 19-22, 2019, Newark, USA
+    - [MDPI Drones - Special Issue "UAS Navigation and Orientation"](http://www.mdpi.com/journal/drones/special_issues/uav_navori)
+      - First author: Kunwoo
+      - Summary: details about UWB-aided localization using EKF
+      - Deadline: Oct 31, 2018
+  - Implementation
+    - a3
+    - a4
+    - a5
+  - Item purchase
+    - a6
+    - a7
+<br/>
+
 
 
 
