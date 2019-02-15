@@ -9,5 +9,5 @@
   - Kunwoo sent the broken TB47S battery to OmniView tech for its repair.
 
 * Feb 15 (2019)
-  - Jahra is writing Kunwoo's EKF-based UWB aided localization code in c++.
-  - Jahra is preparing a simulation for path planning of a drone.
+  - Zahra is writing Kunwoo's EKF-based UWB aided localization code in c++.
+  - Zahra is preparing a simulation for path planning of a drone.
