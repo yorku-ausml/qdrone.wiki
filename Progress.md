@@ -14,5 +14,5 @@
 * Feb 15 (2019)
   - Zahra is writing Kunwoo's EKF-based UWB aided localization code in c++.
   - Zahra is preparing a simulation of scanning a tower with no obstacle.
-
+    - Zahra will pick one or two algorithms and apply it for a fake robot in c++.
 
