@@ -16,3 +16,6 @@
   - Zahra is preparing a simulation of scanning a tower with no obstacle.
     - Zahra will pick one or two algorithms and apply it for a fake robot in c++.
 
+* Mar 7 (2019)
+  - Zahra had a seminar for introducing the paper 'Quality-driven Poisson-guided Autoscanning'.
+
