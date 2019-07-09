@@ -49,6 +49,7 @@ We have the following items:
 * Large size box1 (black) : 110v battery (Duracell), 24-inches monitor & HDMI cable & Power cable, Wifi router, keyboard, 2 mouse
 * Large size box2 (black) : Tripods, chairs
 * Table
+<br/>
 
 ## Packing for 20180529 experiment
 * DJI M100 box : Drone body, DJI batteries, Propellers, NUC power cable
@@ -60,5 +61,30 @@ We have the following items:
 * Laptops (GCS, UWB setting)
 * A document for program setting
 * Helmet, vest
-* Laser distance measurer
+<br/>
+
+## Packing for 20190710 experiment
+* DJI M100 box
+  - Drone body (with payload: silver battery, NUC, UWB 104)
+  - 8 DJI batteries
+  - Propellers
+  - Charger for remote controller & DJI battery
+  - Remote Controller
+  - Laser distance measurer
+* Box M
+  - UWB modules (100, 101, 102, 103)
+  - USB-mUSB cables
+  - Charger for NUC
+  - Charger FOR silver battery
+* Box L
+  - Monitor (with HDMI cables, power cable)
+  - Wifi router
+  - Keyboard & Mouse
+  - Tripods
+  - Charger for DJI batteries
+* 110v battery1
+* 110v battery2
+* Table
+* Chairs
+* Laptops (1 Jungwon/1 Zahra)
 
