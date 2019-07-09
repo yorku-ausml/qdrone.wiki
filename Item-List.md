@@ -88,4 +88,5 @@ We have the following items:
 * Table
 * Chairs
 * Laptops (1 Zahra & 1 Jungwon)
+* GeoSLAM
 <br/>
