@@ -74,6 +74,7 @@ We have the following items:
 * Box M
   - UWB modules (100, 101, 102, 103)
   - USB-mUSB cables
+  - Extra silver battery
   - Tools & Small stuffs (e.g. tapes) 
   - Charger for NUC
   - Charger FOR silver battery
