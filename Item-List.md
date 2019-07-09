@@ -75,9 +75,10 @@ We have the following items:
   - UWB modules (100, 101, 102, 103)
   - USB-mUSB cables
   - Extra silver battery
-  - Tools & Small stuffs (e.g. tapes) 
   - Charger for NUC
   - Charger FOR silver battery
+  - Toolbox
+  - Small stuffs (e.g. tapes) 
 * Box L
   - Monitor (with HDMI cables, power cable)
   - Wifi router
