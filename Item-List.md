@@ -86,5 +86,5 @@ We have the following items:
 * 110v battery2
 * Table
 * Chairs
-* Laptops (1 Jungwon/1 Zahra)
-
+* Laptops (1 Zahra & 1 Jungwon)
+<br/>
