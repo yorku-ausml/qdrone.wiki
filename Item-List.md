@@ -78,7 +78,8 @@ We have the following items:
   - Charger for NUC
   - Charger FOR silver battery
   - Toolbox
-  - Small stuffs (e.g. tapes) 
+  - Laser tags for UWB anchors
+  - Small stuffs (e.g. tapes)
 * Box L
   - Monitor (with HDMI cables, power cable)
   - Wifi router
@@ -90,6 +91,7 @@ We have the following items:
 * Table
 * Chairs
 * Laptops (1 Zahra & 1 Jungwon)
+* iPAD (from the department)
 * Etc
   - GeoSLAM
   - Control Mark
