@@ -51,3 +51,7 @@ Make sure that the following batteries are fully charged.
 * Turn on DJI M100.
 * Turn on DJI remote controller.
 * Run the ROS packages described in https://github.com/jungwonkang/qdrone_all/tree/master/data_logger_oshawa_exp20180530
+<br/>
+
+## Note
+For M100, on the right side of the "SDK setting" tab of DJI Assistant 2, set the Data Type of ACC and GYRO to "Raw Data", and ALTI to "Data Fusion". The reason is that the raw data of acc and gyro are part of the /dji_sdk/imu message.
