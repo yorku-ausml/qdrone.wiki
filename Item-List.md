@@ -76,7 +76,7 @@ We have the following items:
   - USB-mUSB cables
   - Extra silver battery
   - Charger for NUC
-  - Charger FOR silver battery
+  - Charger for silver battery
   - Toolbox
   - Laser tags for UWB anchors
   - Small stuffs (e.g. tapes)
