@@ -35,10 +35,10 @@ Make sure that the following batteries are fully charged.
 * Set all the UWB modules (Unit 100, 101, 102, 103) to *ranging* mode.
 
 ### Getting positions of the UWB anchors
-Using RangeNet
+[Method 1] Using RangeNet
 * Run RangeNet auto-survey, and get the positions of the UWB anchors.
 
-Using Total stations
+[Method 2] Using total station
 * Put on laser tag in each UWB anchor, and get the positions of the anchors.
 <br/>
 
