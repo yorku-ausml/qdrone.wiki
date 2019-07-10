@@ -67,14 +67,14 @@ We have the following items:
 * DJI M100 box
   - Drone body (with payload: silver battery, NUC, UWB 104)
   - 8 DJI batteries
-  - Propellers
+  - Propellers (4 basic, 4 extra)
   - Charger for remote controller & DJI battery
   - Remote Controller
   - Laser distance measurer
 * Box M
   - UWB modules (100, 101, 102, 103)
   - USB-mUSB cables
-  - Extra silver battery
+  - Extra silver batteries (two)
   - Charger for NUC
   - Charger for silver battery
   - Toolbox
@@ -95,4 +95,5 @@ We have the following items:
 * Etc
   - GeoSLAM
   - Control Mark
+  - Cart
 <br/>
