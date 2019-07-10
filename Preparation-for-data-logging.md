@@ -1,12 +1,12 @@
 We need to setup the following things:
-* UWB stations
-* GCS
+* UWB anchors
+* GCS(Ground Control System)
 * Drone
 * Total station (if we have)
 <br/>
 
 
-## 0. Prerequisites
+## Prerequisites
 Make sure that the following batteries are fully charged.
 * Drone batteries (TD47, TD48)
 * 5 UWB module batteries
@@ -15,30 +15,39 @@ Make sure that the following batteries are fully charged.
 * Laptop batteries
 <br/>
 
+## 0. Placing GCS
+* Place a table and chairs
+* Put Wifi router, 24-inches monitor, and GCS laptop on the table, and 110v battery under the table.
+<br/>
 
-## 1. UWB station setup
-### Installing UWB stations
-* Install UWB stations (Now, we use Unit 100, 101, 102, 103 as UWB stations.)
-* Make all the UWB stations have different height.
-* Install stations with the following configuration:
+## 1. UWB anchor setup
+### Installing UWB anchors
+* Install UWB anchors (Now, we use Unit 100, 101, 102, 103 as UWB anchors.)
+* Install anchors with the following configuration and make all the UWB anchors have different height.
 
-  [102] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [103]
+  [102][H3] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [103][H2]
 
-  [100] (0,0) &nbsp;&nbsp;&nbsp; [101] (xxx,0)
+  [100][H1] (0,0) &nbsp;&nbsp;&nbsp; [101][H4] (xxx,0)
 
-### Getting positions of the UWB stations
-* Run RangeNet auto-survey, and get the positions of the UWB stations.
+  Here, Hx indicates the degree of height, and H1<H2<H3<H4.
 
 ### Setting operation mode
-* Set all the UWB modules (Unit 100, 101, 102, 103, 104) to *ranging* mode.
+* Set all the UWB modules (Unit 100, 101, 102, 103) to *ranging* mode.
+
+### Getting positions of the UWB anchors
+Using RangeNet
+* Run RangeNet auto-survey, and get the positions of the UWB anchors.
+
+Using Total stations
+* Put on laser tag in each UWB anchor, and get the positions of the anchors.
 <br/>
 
 
 ## 2. GCS setup
-### Arranging GCS
-* Place a table and chairs
-* Put Wifi router, 24-inches monitor, and GCS laptop on the table, and 110v battery under the table.
 * Turn on Wifi router, 24-inches monitor, and GCS laptop.
+
+### Setting UWB 104 on the drone
+* Set UWB 104 to *ranging* mode.
 
 ### Connecting GCS with Intel NUC (drone payload)
 * Turn on **Intel NUC with 24-inches monitor, a keyboard and a mouse**.
@@ -55,3 +64,6 @@ Make sure that the following batteries are fully charged.
 
 ## Note
 For M100, on the right side of the "SDK setting" tab of DJI Assistant 2, set the Data Type of ACC and GYRO to "Raw Data", and ALTI to "Data Fusion". The reason is that the raw data of acc and gyro are part of the /dji_sdk/imu message.
+  - ACC, GYRO -> Raw Data
+  - ALTI -> Data Fusion
+<br/>
