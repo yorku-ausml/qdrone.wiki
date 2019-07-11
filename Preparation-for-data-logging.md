@@ -3,6 +3,8 @@ We need to setup the following things:
 * GCS(Ground Control System)
 * Drone
 * Total station (if we have)
+
+Make sure that we also have insurance.
 <br/>
 
 
