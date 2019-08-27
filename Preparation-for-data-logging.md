@@ -31,7 +31,7 @@ Make sure that the following batteries are fully charged.
 
   [100][H1] (0,0) &nbsp;&nbsp;&nbsp; [101][H4] (xxx,0)
 
-  Here, Hx indicates the degree of height, and H1<H2<H3<H4.
+  Here, Hx indicates the magnitude of height, and H1<H2<H3<H4.
 
 ### Setting operation mode
 * Set all the UWB modules (Unit 100, 101, 102, 103) to *ranging* mode.
