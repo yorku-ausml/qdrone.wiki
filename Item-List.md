@@ -110,12 +110,13 @@ We have the following items:
   - UWB modules (100, 101, 102, 103)
   - USB-mUSB cables
   - Extra silver batteries (2)
-  - NUC Cable
+  - NUC Power Cable
   - Charger for silver battery (2)
   - Toolbox
   - Laser tags for UWB anchors (Sheet + 4 taped)
   - GoPro Hero7
   - Gimbal
+  - Two containter
 
 * Box L
   - Monitor ()
