@@ -134,6 +134,6 @@ We have the following items:
   - Control Mark (*10)
   - Cart
   - Generator
-  - Total Station
+  - Total Station (Leica)
 <br/>
 
