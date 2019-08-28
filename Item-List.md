@@ -97,3 +97,39 @@ We have the following items:
   - Control Mark
   - Cart
 <br/>
+
+## Packing for 20190828 experiment
+* DJI M100 box
+  - Drone body (with payload: silver battery, NUC, UWB 104)
+  - 8 DJI batteries
+  - Propellers (4 basic, 4 extra)
+  - Charger for remote controller & DJI battery
+  - Remote Controller
+  - Laser distance measurer
+* Box M
+  - UWB modules (100, 101, 102, 103)
+  - USB-mUSB cables
+  - Extra silver batteries (two)
+  - Charger for NUC
+  - Charger for silver battery
+  - Toolbox
+  - Laser tags for UWB anchors
+  - Small stuffs (e.g. tapes)
+* Box L
+  - Monitor (with HDMI cables, power cable)
+  - Wifi router
+  - Keyboard & Mouse
+  - Tripods
+  - Charger for DJI batteries
+* 110v battery1
+* 110v battery2
+* Table
+* Chairs
+* Laptops (1 Zahra & 1 Jungwon)
+* iPAD (from the department)
+* Etc
+  - GeoSLAM
+  - Control Mark
+  - Cart
+<br/>
+
