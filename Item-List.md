@@ -109,27 +109,31 @@ We have the following items:
 * Box M
   - UWB modules (100, 101, 102, 103)
   - USB-mUSB cables
-  - Extra silver batteries (two)
-  - Charger for NUC
-  - Charger for silver battery
+  - Extra silver batteries (2)
+  - NUC Cable
+  - Charger for silver battery (2)
   - Toolbox
-  - Laser tags for UWB anchors
-  - Small stuffs (e.g. tapes)
+  - Laser tags for UWB anchors (Sheet + 4 taped)
+  - GoPro Hero7
+  - Gimbal
+
 * Box L
-  - Monitor (with HDMI cables, power cable)
+  - Monitor ()
   - Wifi router
   - Keyboard & Mouse
-  - Tripods
+  - Tripods (*4)
   - Charger for DJI batteries
+  - Small box (HDMI cables, power cable, mouse)
 * 110v battery1
-* 110v battery2
 * Table
 * Chairs
 * Laptops (1 Zahra & 1 Jungwon)
 * iPAD (from the department)
 * Etc
   - GeoSLAM
-  - Control Mark
+  - Control Mark (*10)
   - Cart
+  - Generator
+  - Total Station
 <br/>
 
