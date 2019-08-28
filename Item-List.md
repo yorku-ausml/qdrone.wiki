@@ -124,6 +124,7 @@ We have the following items:
   - Tripods (*4)
   - Charger for DJI batteries
   - Small box (HDMI cables, power cable, mouse)
+  - Extension Cable
 * 110v battery1
 * Table
 * Chairs
