@@ -18,4 +18,4 @@
 
 [[Meeting Minutes]]
 
-[[Useful Links & Articles]]
+[[Useful Links and Articles]]
