@@ -4,6 +4,7 @@
   - https://www.tc.gc.ca/en/services/aviation/drone-safety/new-rules-drones.html
 <br/>
 
+
 # Articles
 * How drones are modernizing mining operations
   - https://www.hatch.com/en/About-Us/Publications/Blogs/2018/03/How-drones-are-modernizing-mining-operations
@@ -12,3 +13,11 @@
 * Safety, Speed and Using Underground LIDAR (CMS) with Unmanned Aerial Service Inc (UAS Inc.)
   - https://www.linkedin.com/pulse/safety-speed-using-underground-lidar-cms-unmanned-aerial-mackinnon
 <br/>
+
+
+# Etc
+* MDPI Drones Special Issue: Unmanned Aerial Vehicles in Geomatics
+  - https://www.mdpi.com/journal/drones/special_issues/UAVs_in_Geomatics
+  - Deadline: Feb 28 2020
+
+
