@@ -20,4 +20,7 @@
   - https://www.mdpi.com/journal/drones/special_issues/UAVs_in_Geomatics
   - Deadline: Feb 28 2020
 
+* IEEE ICAS2020
+  - https://2020.ieee-icas.org/
+  - Deadline: Apr 15 2020
 
