@@ -12,6 +12,9 @@
 
 * Safety, Speed and Using Underground LIDAR (CMS) with Unmanned Aerial Service Inc (UAS Inc.)
   - https://www.linkedin.com/pulse/safety-speed-using-underground-lidar-cms-unmanned-aerial-mackinnon
+
+* GCPs vs RTK vs PPK: When to Use What and Why
+  - https://waypoint.sensefly.com/gcps-rtk-ppk-when-what-why/
 <br/>
 
 
