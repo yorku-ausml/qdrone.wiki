@@ -18,6 +18,9 @@
   - https://waypoint.sensefly.com/gcps-rtk-ppk-when-what-why/
 <br/>
 
+* Microsoft researchers train AI in simulation to control a real-world drone
+  - https://venturebeat-com.cdn.ampproject.org/c/s/venturebeat.com/2020/03/18/microsoft-researchers-train-ai-in-simulation-to-control-a-real-world-drone/amp/
+<br/>
 
 # Etc
 * IEEE ICAS2020
