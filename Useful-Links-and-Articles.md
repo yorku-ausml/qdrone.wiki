@@ -22,6 +22,11 @@
   - https://venturebeat-com.cdn.ampproject.org/c/s/venturebeat.com/2020/03/18/microsoft-researchers-train-ai-in-simulation-to-control-a-real-world-drone/amp/
 <br/>
 
+* Learning-based Bias Correction for Accurate Ultra-wideband Localization of a Crazyflie
+  - https://www.bitcraze.io/2020/04/learning-based-bias-correction-for-accurate-ultra-wideband-localization-of-a-crazyflie/
+<br/>
+
+
 # Etc
 * IEEE ICAS2020
   - https://2020.ieee-icas.org/
